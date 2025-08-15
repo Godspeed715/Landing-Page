@@ -1,0 +1,155 @@
+html,body{
+    margin: 0;
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+}
+header{
+    background: #1F2937;
+    padding: 1% 10% 6% 10%;
+    gap: 10px;
+    color: #F9FAF8;
+}
+header .top,header .bottom{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+}
+header .top{
+    margin-bottom:70px ;
+    
+}
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: #E5E7EB;
+}
+.logo{
+    font-weight: 900;
+}
+.placeholder{
+    flex-shrink: 0;
+    width: 300px;
+    height: 150px;
+    background:#848689 ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text{
+    width: 40%;
+}
+
+.text .main{
+    font-size: 230%;
+    font-weight: 900;
+}
+header button{
+    color: #F9FAF8;
+    padding: 6px 12px;
+    background: #3882F6;
+    border-radius: 8px;
+    border: 0px solid white;
+    cursor: pointer;
+}
+
+.random{    
+    padding: 30px 100px 100px 100px ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.random .info{
+    font-weight: 900;   
+}
+.images{
+    display: flex;
+    justify-content:space-around;
+    gap: 35px;
+    align-items: baseline;
+
+}
+.image{
+    width: 100px;
+    height: 100px;
+    border: 3px solid #3882F6;
+    border-radius: 10%;
+}
+.image-box{
+    width: 100px;
+}
+
+.quote{
+    background: #e5e7eb;
+    padding: 80px 150px;
+    font-size: 200%;
+    font-weight: 100;
+    font-style: italic;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.quote .name{
+    font-weight: 900;
+    font-size: 50%;
+    text-align: right;
+    
+}
+.quote .text{
+    text-align: justify;
+    width: 100%;
+}
+
+.blue-box-container{
+    padding: 80px 150px;
+    background: #F9FAF8;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.blue-box{
+    padding: 30px 100px;
+    background: #3882F6;
+    display: flex;
+    align-items:center;
+    border-radius: 8px;
+    gap: 30px;
+    font-size: 100%;
+    min-width: 70%;
+    justify-content: space-between;
+}
+
+.blue-box-container button{
+    border-radius: 8px;
+    color: #F9FAF8;
+    border: 2px solid #F9FAF8;
+    padding: 5px 10px;
+    background: #3882F6;
+    cursor: pointer;
+    min-width: 100px;
+}
+.blue-box-container span{
+    font-weight: 900;
+    font-size: 120%;
+}
+
+footer{
+    background: #1F2937;
+    color: #F9FAF8;
+    font-size: 70%;
+    text-align: center;
+}
+footer div{
+    
+    padding: 25px;
+}
